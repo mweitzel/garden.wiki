@@ -1,0 +1,13 @@
+## Rocktown Center Highline
+
+### Location
+
+This highline is above the central corridor in [Rocktown](https://en.wikipedia.org/wiki/Rocktown_(Georgia)). Access to the top is easiest from behind the Mario/Luigi/Yoshi boulder at [Hueco Simulator].(https://www.mountainproject.com/v/hueco-simulator/106915010)
+
+It spans from a large rock top to a standalone pillar.
+
+### Protection and Rigging
+
+The protection is all natural, and can be done entirely by with webbing and biners.
+
+The pillar its self can be slung with webbing. On the main side, however, the rock has shallow features which can be slung and the tension balanced. The line lies against the rock and will need a mat or crash-pad to avoid abrasion.

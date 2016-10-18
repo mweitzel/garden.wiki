@@ -12,4 +12,6 @@ It spans from a large rock top to a standalone pillar and is about 30 feet long.
 
 The protection is all natural, and can be done entirely by with webbing and biners.
 
-The pillar its self can be slung with webbing. On the main side, however, the rock has shallow features which can be slung and the tension balanced. The line lies against the rock and will need a mat or crash-pad to avoid abrasion.
+The top of the pillar can be slung with webbing.
+
+On the main side, however, the rock has shallow features which can be slung and the tension balanced. The features are sharp and need to be padded with towels. The line lies against the rock and will need a mat or crash-pad to avoid abrasion.

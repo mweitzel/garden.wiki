@@ -6,7 +6,7 @@
 
 This highline is above the central corridor in [Rocktown](https://en.wikipedia.org/wiki/Rocktown_(Georgia)). Access to the top is easiest from behind the Mario/Luigi/Yoshi boulder at [Hueco Simulator](https://www.mountainproject.com/v/hueco-simulator/106915010)
 
-It spans from a large rock top to a standalone pillar.
+It spans from a large rock top to a standalone pillar and is about 30 feet long.
 
 ### Protection and Rigging
 

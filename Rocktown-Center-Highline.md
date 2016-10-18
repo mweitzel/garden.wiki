@@ -1,5 +1,7 @@
 ## Rocktown Center Highline
 
+![rocktown-center-slackline](https://cloud.githubusercontent.com/assets/318925/19491174/f28813be-953f-11e6-9ac8-e2e2db390f59.jpg)
+
 ### Location
 
 This highline is above the central corridor in [Rocktown](https://en.wikipedia.org/wiki/Rocktown_(Georgia)). Access to the top is easiest from behind the Mario/Luigi/Yoshi boulder at [Hueco Simulator](https://www.mountainproject.com/v/hueco-simulator/106915010)

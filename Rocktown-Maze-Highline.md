@@ -1,4 +1,4 @@
-## Rocktown Center Highline
+## Rocktown Maze Highline
 
 ![rocktown-maze-highline](https://cloud.githubusercontent.com/assets/318925/19493159/953c0c80-9547-11e6-9e73-6bfded03000d.jpg)
 
